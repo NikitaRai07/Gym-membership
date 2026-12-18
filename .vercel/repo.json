@@ -1,0 +1,11 @@
+{
+  "remoteName": "origin",
+  "projects": [
+    {
+      "id": "prj_V55EhO1bthXo0cxJEAyJNTomZVIM",
+      "name": "gym-membership",
+      "directory": ".",
+      "orgId": "team_rmarC2GwaCEYecjtyWGXiVqM"
+    }
+  ]
+}

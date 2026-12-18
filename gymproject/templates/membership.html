@@ -1,11 +1,16 @@
+HTML
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Gym Membership</title>
+    <title>Gym Membership Registration</title>
 </head>
 <body>
 
     <h1>Gym Membership Registration</h1>
+
+    {% if success %}
+        <h3 style="color: green;">{{ success }}</h3>
+    {% endif %}
 
     <form method="POST">
         {% csrf_token %}
@@ -26,8 +31,8 @@
 
         <select name="trainer" required>
             <option value="">Select Trainer Option</option>
-            <option value="No Trainer">No Trainer</option>
-            <option value="With Trainer">With Trainer</option>
+            <option value="no trainer">No Trainer</option>
+            <option value="with trainer">With Trainer</option>
         </select>
 
         <br><br>
