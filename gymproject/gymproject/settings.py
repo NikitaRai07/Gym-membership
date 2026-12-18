@@ -86,16 +86,20 @@ if os.environ.get('VERCEL'):
     tmp_db = '/tmp/db.sqlite3'
     if not os.path.exists(tmp_db):
         shutil.copy2(BASE_DIR / 'db.sqlite3', tmp_db)
-    DB_PATH = tmp_db
-else:
-    DB_PATH = BASE_DIR / 'db.sqlite3'
-
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': DB_PATH,
+    DATABASES = {
+        'default': {
+            'ENGINE': 'django.db.backends.sqlite3',
+            'NAME': tmp_db,
+        }
     }
-}
+else:
+    DATABASES = {
+        'default': {
+            'ENGINE': 'django.db.backends.sqlite3',
+            'NAME': BASE_DIR / 'db.sqlite3',
+        }
+    }
+
 
 
 # Password validation
